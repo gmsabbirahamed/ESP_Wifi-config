@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ESP32 WiFi Configuration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🌐 WiFi Configuration</h1>
+            <p>Select your WiFi network and enter credentials</p>
+        </div>
+        
+        <div class="wifi-list-container">
+            <div class="scan-section">
+                <button id="scanBtn" class="btn primary">Scan Networks</button>
+                <div id="scanStatus" class="status"></div>
+            </div>
+            
+            <div id="wifiList" class="wifi-list">
+                <!-- WiFi networks will be populated here -->
+            </div>
+        </div>
+
+        <div class="manual-section">
+            <h3>Or Enter Manually</h3>
+            <form id="wifiForm">
+                <div class="form-group">
+                    <label for="ssid">SSID:</label>
+                    <input type="text" id="ssid" name="ssid" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" name="password">
+                </div>
+                <button type="submit" class="btn success">Connect</button>
+            </form>
+        </div>
+
+        <div id="message" class="message"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
